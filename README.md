@@ -2,7 +2,7 @@
 
 
 ## Abstract / TL;DR
-CrossWars is a free web app that delivers a daily mini-crossword and adds realtime social competition: solve solo or race ofriends while seeing each other’s progress. 
+CrossWars is a free web app that delivers a daily mini-crossword and adds realtime social competition: solve solo or race friends while seeing each other’s progress. 
 Our goal is to make bite-sized crossword fun accessible, social, and paywall-free.
 
 ## Goals
