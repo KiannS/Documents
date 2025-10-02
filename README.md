@@ -1,4 +1,4 @@
-# CrossWars — free, social mini-crosswords
+# CrossWars — free, social, mini-crosswords
 
 
 ## Abstract / TL;DR
